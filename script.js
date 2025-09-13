@@ -1,0 +1,1 @@
+alert("Welcome to Supercell Website clone Developed by Vishuddhanand")
